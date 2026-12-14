@@ -1,0 +1,7 @@
+Name:praveen lohar
+College:IIITA
+Roll Number:IEC2026041
+Branch:ECE
+Year:1st
+GitHub Username:iec2026041-dot
+One Line About Yourself: i am interested in building cool stuff.
